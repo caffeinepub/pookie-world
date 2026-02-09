@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Actor exposes activateBarettaWorld which triggers a runtime trap.",
+  "feature_evidence.json": "Feature evidence listing promotion-related features, associated files, components, and tests.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend components, hooks, styles, and config files.",
+  "frontend/index.css": "Tailwind base and theme variables defining pink color system and dark mode tokens.",
+  "frontend/index.html": "Root HTML shell mounting the React app with title 'Pookie World 💕'.",
+  "frontend/src/App.tsx": "Main React entry that runs the promotion hook and renders PookieWorld.",
+  "frontend/src/components/PookieWorld/FloatingHearts.tsx": "Generates and animates floating heart elements with randomized properties.",
+  "frontend/src/components/PookieWorld/PookieWorld.tsx": "Two‑page pink UI with icons, messages, and soft‑music toggle using useSoftMusic.",
+  "frontend/src/hooks/useActor.ts": "Creates and manages authenticated or anonymous backend actor using react‑query.",
+  "frontend/src/hooks/useBarettaWorldPromotion.ts": "Calls backend promotion once per session, stores flag in localStorage, and records permanent URL.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity context and provider managing login, identity loading, and state transitions.",
+  "frontend/src/hooks/useSoftMusic.ts": "Web Audio–based soft music generator with sine oscillators, filters, and start/stop logic.",
+  "frontend/src/index.css": "Defines global styles, theme variables, Tailwind layers, pink gradient background, glassmorphism card UI, page transitions, and floating heart animations.",
+  "frontend/src/main.tsx": "Bootstraps the React app, wrapping it with React Query and the InternetIdentityProvider.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom fonts, OKLCH color tokens, radius settings, animations, and enabled plugins.",
+  "project_state.json": "Describes the project’s state, features, requirements, issues, and architectural notes for the pink-themed Pookie/Baretta World UI."
+}

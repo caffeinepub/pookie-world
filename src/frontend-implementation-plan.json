@@ -1,0 +1,41 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Baretta World draft promotion to permanent URL (frontend trigger)",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Trigger promotion of the currently deployed Baretta World draft to the permanent live URL from the app.",
+      "acceptanceCriteria": [
+        "The permanent live URL serves the same content as the latest draft the user approved.",
+        "The permanent live URL is stable (does not change between visits) and is not labeled as a draft/preview environment."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useBarettaWorldPromotion.ts",
+          "operation": "create",
+          "description": "Create a small hook that uses the backend actor to call the available backend capability to activate Baretta World (activateBarettaWorld) once per browser (e.g., guarded by localStorage) and avoids any user-facing copy changes. Use the core-infrastructure backend connection setup already used by the app (via existing actor creation). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the promotion hook into app startup so the promotion call is attempted automatically when the actor is ready, without adding new routes/pages or changing any visible UI/copy. Use the existing actor access pattern (useActor) from core-infrastructure wiring. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Expose the resulting permanent public URL after promotion in a non-UI way.",
+      "acceptanceCriteria": [
+        "A single permanent public URL is returned and is reachable in a browser without requiring special access."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useBarettaWorldPromotion.ts",
+          "operation": "modify",
+          "description": "After a successful promotion call, derive a single permanent public URL from the runtime location (e.g., window.location.origin) and record it for retrieval (e.g., console logging and/or assigning to a well-named window global and localStorage) without changing any user-facing copy. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

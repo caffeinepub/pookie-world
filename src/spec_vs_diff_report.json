@@ -1,0 +1,50 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-09T20:17:24.842Z",
+  "summary": "The diff adds a frontend hook that attempts to \"promote\" Baretta World by calling a new backend method and derives a \"permanent URL\" from `window.location.origin`, but the backend implementation traps (fails) and there is no clear mechanism to actually promote a draft deployment to a stable non-draft URL or to provide a single resulting permanent public URL as required.",
+  "missing_requirements": [
+    {
+      "id": "REQ-9",
+      "requirement": "Promote the currently deployed Baretta World draft to the permanent live (non-draft) URL.",
+      "reason": "The backend `activateBarettaWorld()` implementation currently always traps, so promotion cannot succeed. Additionally, the frontend only derives `window.location.origin` and does not demonstrate changing from a draft/preview URL to a stable non-draft live URL or ensuring the permanent URL serves the approved draft content.",
+      "evidence": [
+        "backend/main.mo",
+        "frontend/src/hooks/useBarettaWorldPromotion.ts"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "requirement": "After promotion, provide the resulting permanent public URL for Baretta World.",
+      "reason": "The hook stores/logs a derived URL, but there is no implemented behavior that returns/presents a single permanent public URL to the requester/user (beyond console logging and a debug global).",
+      "evidence": [
+        "frontend/src/hooks/useBarettaWorldPromotion.ts",
+        "frontend/src/App.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Automatic promotion attempt on app load with localStorage guard (`baretta_world_promoted`) and global debug exposure (`window.barettaWorldPermanentUrl`) plus console logging.",
+      "reason": "The BuildRequest asks to promote the draft to a permanent live URL and provide that URL; it does not request client-side localStorage gating, global debug variables, or console logging as part of the product behavior.",
+      "evidence": [
+        "frontend/src/hooks/useBarettaWorldPromotion.ts"
+      ]
+    },
+    {
+      "description": "Backend `activateBarettaWorld()` method added but implemented as a runtime trap.",
+      "reason": "The BuildRequest does not ask for a failing/trapping backend endpoint; this does not contribute to meeting the promotion requirement and introduces new backend behavior contrary to the stated non-goals.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/src/App.tsx",
+    "frontend/src/hooks/useBarettaWorldPromotion.ts",
+    "project_state.json"
+  ]
+}

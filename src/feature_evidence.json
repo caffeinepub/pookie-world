@@ -1,0 +1,42 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-promote-the-currently-deployed-baretta-world-draft-to-the-permanent-live-non-draft-url",
+      "featureTitle": "Promote the currently deployed Baretta World draft to the permanent live (non-draft) URL.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useBarettaWorldPromotion.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-after-promotion-provide-the-resulting-permanent-public-url-for-baretta-world",
+      "featureTitle": "After promotion, provide the resulting permanent public URL for Baretta World.",
+      "files": [
+        "frontend/src/hooks/useBarettaWorldPromotion.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

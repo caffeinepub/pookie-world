@@ -1,0 +1,52 @@
+{
+  "kind": "build_request",
+  "title": "Promote current draft to the permanent live URL",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Promote the currently deployed Baretta World draft to the permanent live (non-draft) URL.",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "Yes move to permanent url"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The permanent live URL serves the same content as the latest draft the user approved.",
+        "The permanent live URL is stable (does not change between visits) and is not labeled as a draft/preview environment."
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "After promotion, provide the resulting permanent public URL for Baretta World.",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-3"
+        ],
+        "quotes": [
+          "Yes move to permanent url"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A single permanent public URL is returned and is reachable in a browser without requiring special access."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any user-facing copy; keep all user-facing text in English.",
+    "Do not edit files under frontend/src/components/ui or any paths listed as immutable in SYSTEM_CONTEXT."
+  ],
+  "nonGoals": [
+    "Adding new UI features or changing the existing PookieWorld/Baretta World design.",
+    "Backend feature development or data persistence changes."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

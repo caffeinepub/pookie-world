@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "Create a cute pink-themed single-page “Baretta World” mini-site with floating heart animation, two card-style pages with transitions, and an optional soft-music toggle.",
+  "architectural_notes": [
+    "Single static HTML page with embedded CSS (and expected JS) for animations, page switching, and music toggle.",
+    "UI style: pink gradient background + glassmorphism card + emoji-based icon rows."
+  ],
+  "known_issues": [
+    "Provided HTML snippet appears truncated/incomplete at the end of the optional audio comment section (ends at '1').",
+    "JS functions referenced in HTML (goToPage2(), toggleMusic()) are not included in the provided snippet."
+  ],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-the-pookie-world-ui-as-a-react-page-that-visually-matches-the-provided-html-css-pink-gradient-background-centered-glassmorphism-card-emoji-icon-row-headline-and-body-copy-and-a-primary-continue-button-on-page-1",
+      "title": "Implement the “Pookie World” UI as a React page that visually matches the provided HTML/CSS: pink gradient background, centered glassmorphism card, emoji icon row, headline and body copy, and a primary “Continue” button on Page 1.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-floating-hearts-background-animation-layer-behind-the-card-s-matching-the-provided-concept-multiple-small-pink-hearts-rising-upward-continuously-with-varied-horizontal-positions-sizes-opacities-and-animation-durations",
+      "title": "Add a floating hearts background animation layer behind the card(s), matching the provided concept: multiple small pink hearts rising upward continuously with varied horizontal positions, sizes/opacities, and animation durations.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-two-page-flow-with-smooth-transitions-clicking-continue-switches-from-page-1-to-page-2-using-an-opacity-and-slight-translate-animation-equivalent-to-the-provided-hidden-class-behavior",
+      "title": "Implement the two-page flow with smooth transitions: clicking “Continue 💗” switches from Page 1 to Page 2 using an opacity and slight translate animation, equivalent to the provided `.hidden` class behavior.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-toggle-soft-music-control-on-page-2-that-starts-stops-soft-background-audio-without-requiring-any-external-audio-file",
+      "title": "Implement a “🎶 Toggle Soft Music” control on Page 2 that starts/stops soft background audio without requiring any external audio file.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-all-user-facing-text-is-in-english-and-matches-the-provided-copy-exactly-including-punctuation-and-emoji",
+      "title": "Ensure all user-facing text is in English and matches the provided copy exactly (including punctuation and emoji).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-only-the-selected-h1-element-at-xpath-html-1-body-1-div-1-div-1-div-2-div-1-h1-1-so-that-its-displayed-text-reads-exactly-hey-baretta",
+      "title": "Update only the selected H1 element at XPath /html[1]/body[1]/div[1]/div[1]/div[2]/div[1]/h1[1] so that its displayed text reads exactly: \"Hey Baretta\".",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-promote-the-currently-deployed-baretta-world-draft-to-the-permanent-live-non-draft-url",
+      "title": "Promote the currently deployed Baretta World draft to the permanent live (non-draft) URL.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-after-promotion-provide-the-resulting-permanent-public-url-for-baretta-world",
+      "title": "After promotion, provide the resulting permanent public URL for Baretta World.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build the “Pookie World” HTML mini-site with gradient background, glassmorphism cards, and emoji icon rows",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add floating hearts background animation layer (CSS + JS-generated hearts)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement two-page flow with smooth transitions (Page 1 -> Page 2 via Continue button)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Implement music toggle button for soft background audio (no external file requirement noted)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Publish/deploy Baretta World to the permanent live URL (promote current draft to live)",
+      "reqIds": [],
+      "status": "in_progress"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Publish/deploy the current Baretta World draft to the permanent live URL (promote the current draft to live).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Publish/deploy the current Baretta World draft to the permanent live URL (promote the current draft to live) and provide the resulting public URL.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Baretta world",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Root application component that wires the promotion hook and renders the PookieWorld component.",
+  "frontend/src/components/PookieWorld/PookieWorld.tsx": "Main component managing the two-page flow with glassmorphism cards, emoji icons, Page 1 headline \"Hey Baretta\", and music toggle functionality.",
+  "frontend/src/components/PookieWorld/FloatingHearts.tsx": "Background animation component that generates and animates floating pink hearts with varied sizes, speeds, and positions.",
+  "frontend/src/hooks/useSoftMusic.ts": "Custom React hook using Web Audio API to generate soft, dreamy background music with multiple sine wave oscillators in a major chord progression.",
+  "frontend/src/index.css": "Global styles with pink-themed OKLCH color system, Poppins font, glassmorphism card styling, floating hearts animation, and responsive layout.",
+  "frontend/index.html": "HTML entry point with updated title \"Pookie World 💕\".",
+  "frontend/tailwind.config.js": "Tailwind configuration with Poppins font family and pink-themed color tokens.",
+  "frontend/src/hooks/useBarettaWorldPromotion.ts": "Custom hook that automatically calls activateBarettaWorld on the backend actor once per browser session (guarded by localStorage), derives and logs the permanent public URL from window.location.origin."
+}
